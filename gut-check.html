@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gut Symptom Check · JSV Clinic</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1f3d2f">
+<meta property="og:site_name" content="JSV Clinic"><meta property="og:type" content="website"><meta property="og:image" content="assets/doctor-standing.jpg">
+<meta name="description" content="A 3-minute check to see which gut patterns your symptoms match: IBS, SIBO/IMO, stomach lining stress, constipation and warning signs.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head><body data-page="gutcheck">
+<a class="skip" href="#main">Skip to content</a>
+<section class="page-hero" style="padding-bottom:30px"><div class="wrap narrow" id="qz">
+  <div id="intro">
+    <div class="eyebrow">JSV Clinic · Gut health</div>
+    <h1>Gut Symptom <em>Check</em></h1>
+    <p class="lead" style="margin:18px 0 26px">A 3-minute check to understand which gut patterns your symptoms match, and what to explore next.</p>
+    <div class="qcard">
+      <strong>This check looks for patterns of:</strong>
+      <ul class="intro-list">
+        <li>IBS (irritable bowel syndrome) and its type</li><li>SIBO / IMO (bacterial or methane overgrowth)</li>
+        <li>Stomach lining stress: acidity, low acid, H. pylori</li><li>Stubborn constipation and food triggers</li><li>Warning signs that need a doctor first</li>
+      </ul>
+      <p class="qnote">About 25 quick questions. Your answers stay on your device. This is a screening tool, not a diagnosis.</p>
+      <div class="qnav"><span></span><button class="qprimary" id="startBtn">Start the check →</button></div>
+    </div>
+  </div>
+  <div id="quiz" class="hidden">
+    <div class="step-label"><span id="stepName"></span><span id="stepCount"></span></div>
+    <div class="progress"><span id="bar"></span></div>
+    <div class="qcard"><div id="stepBody"></div><div class="err" id="err"></div>
+      <div class="qnav"><button class="qghost" id="backBtn">← Back</button><button class="qprimary" id="nextBtn">Next →</button></div></div>
+  </div>
+  <div id="results" class="hidden">
+    <h1>Your gut <em>pattern</em></h1>
+    <p class="lead" style="margin:14px 0 22px">Based on your answers. Read this as a guide to what's worth investigating, not a diagnosis.</p>
+    <div id="resBody"></div>
+    <div class="cta">
+      <a class="qprimary qlink" id="bookBtn" href="contact.html">Book a consultation with JSV Clinic</a>
+      <a class="qghost qlink" id="waBtn" href="#" target="_blank" rel="noopener">Share my results on WhatsApp</a>
+      <button class="qghost" id="copyBtn">Copy my results</button>
+      <button class="qghost" id="restartBtn">Start again</button>
+    </div>
+    <p class="qdisc">This symptom check is for education and screening only. It does not diagnose any condition or replace a medical consultation. If you have any warning signs, or symptoms that are severe or getting worse, please see a doctor promptly.</p>
+  </div>
+</div></section>
+<script src="assets/main.js"></script>
+<script src="assets/quiz.js"></script>
+</body></html>
